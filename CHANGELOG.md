@@ -4,6 +4,11 @@ Notable changes to this project are documented in this file.
 
 #### Unreleased
 
+### [2.0.1] - 2026-12-09
+
+- export lowercaseName
+- nictool: store RRSIG as v2 does (#72)
+
 - feat(nictool): map RRSIG rdata to and from `address`, as BIND text the way NicTool 2 stores it
 - feat: export `lowercaseName`, RFC 4343 case folding for a presentation-format name
 
@@ -488,3 +493,4 @@ Notable changes to this project are documented in this file.
 [1.8.2]: https://github.com/NicTool/dns-resource-record/releases/tag/v1.8.2
 [1.9.0]: https://github.com/NicTool/dns-resource-record/releases/tag/v1.9.0
 [2.0.0]: https://github.com/NicTool/dns-resource-record/releases/tag/v2.0.0
+[2.0.1]: https://github.com/NicTool/dns-resource-record/releases/tag/v2.0.1
