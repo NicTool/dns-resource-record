@@ -284,3 +284,10 @@ describe('isHexDigest', function () {
     assert.equal(tlsa(0, 'aabb').get('matching type'), 0)
   })
 })
+
+describe('lowercaseName', function () {
+  it('folds ASCII letters and leaves escapes and other bytes alone (RFC 4343)', () => {
+    assert.equal(RRTypes.lowercaseName('WwW.Ex\\065mple.COM.'), 'www.ex\\065mple.com.')
+    assert.equal(RRTypes.lowercaseName('A\\B.Ä.example.'), 'a\\B.Ä.example.')
+  })
+})

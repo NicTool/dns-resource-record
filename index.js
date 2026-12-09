@@ -153,5 +153,6 @@ export {
 }
 
 export { getMap, applyMap, unApplyMap } from './lib/nictool.js'
+export { lowercaseName } from './lib/name.js'
 
 export default RR
